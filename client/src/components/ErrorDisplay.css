@@ -1,0 +1,153 @@
+.error-display {
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  border-radius: 16px;
+  padding: 2rem;
+  max-width: 550px;
+  margin: 0 auto;
+  text-align: center;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.error-display.content-error {
+  background: rgba(245, 158, 11, 0.1);
+  border-color: rgba(245, 158, 11, 0.3);
+}
+
+.error-icon {
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(239, 68, 68, 0.15);
+  border-radius: 50%;
+  color: var(--error);
+  margin: 0 auto 1rem;
+}
+
+.content-error .error-icon {
+  background: rgba(245, 158, 11, 0.15);
+  color: var(--warning);
+}
+
+.error-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--error);
+  margin-bottom: 0.5rem;
+}
+
+.content-error .error-title {
+  color: var(--warning);
+}
+
+.error-message {
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+  line-height: 1.5;
+}
+
+.accuracy-info {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.accuracy-label {
+  color: var(--text-muted);
+}
+
+.accuracy-value {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--error);
+}
+
+.accuracy-threshold {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.attempts-info {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  margin-bottom: 1.5rem;
+}
+
+.error-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.action-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  font-family: inherit;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.action-btn.primary {
+  background: var(--accent-primary);
+  color: var(--bg-primary);
+}
+
+.action-btn.primary:hover {
+  background: #0ea5c1;
+}
+
+.action-btn.secondary {
+  background: var(--bg-card);
+  color: var(--text-primary);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.action-btn.secondary:hover {
+  background: var(--bg-card-hover);
+}
+
+.tips {
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 10px;
+  padding: 1rem;
+  text-align: left;
+}
+
+.tips h4 {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.tips ul {
+  margin: 0;
+  padding-left: 1.25rem;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+}
+
+.tips li {
+  margin-bottom: 0.25rem;
+}
+
+@media (max-width: 500px) {
+  .error-actions {
+    flex-direction: column;
+  }
+}
+
+
